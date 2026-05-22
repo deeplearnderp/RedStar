@@ -1,0 +1,74 @@
+<UserControl x:Class="RedStar.Controls.ConsolePanelControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="180" d:DesignWidth="1200">
+    <Border Background="{StaticResource Brush.Background.Deep}"
+            BorderBrush="{StaticResource Brush.Border.Subtle}"
+            BorderThickness="0,1,0,0">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Border Grid.Row="0" Padding="12,6"
+                    Background="{StaticResource Brush.Background.Secondary}"
+                    BorderBrush="{StaticResource Brush.Border.Subtle}"
+                    BorderThickness="0,0,0,1">
+                <Grid>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock Text="▸" Foreground="{StaticResource Brush.Accent.Secondary}" Margin="0,0,8,0" />
+                        <TextBlock Text="CONSOLE" Style="{StaticResource Text.Caption}" FontWeight="Bold" VerticalAlignment="Center" />
+                        <TextBlock Text="{Binding EntryCount, StringFormat={}({0} entries)}"
+                                   Style="{StaticResource Text.Caption}"
+                                   Margin="8,0,0,0" VerticalAlignment="Center" />
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <ToggleButton Content="Pause scroll"
+                                      Style="{StaticResource ToggleButton.Console}"
+                                      IsChecked="{Binding IsPaused, Mode=OneWay}"
+                                      Command="{Binding TogglePauseCommand}"
+                                      Margin="0,0,8,0" />
+                        <Button Content="Clear" Style="{StaticResource Button.Ghost}"
+                                Command="{Binding ClearCommand}"
+                                Padding="10,4" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <ListBox x:Name="LogList"
+                     Grid.Row="1"
+                     ItemsSource="{Binding Entries}"
+                     Background="Transparent"
+                     BorderThickness="0"
+                     Padding="12,6"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     ScrollViewer.VerticalScrollBarVisibility="Auto"
+                     VirtualizingPanel.IsVirtualizing="True"
+                     VirtualizingPanel.VirtualizationMode="Recycling">
+                <ListBox.ItemContainerStyle>
+                    <Style TargetType="ListBoxItem">
+                        <Setter Property="Padding" Value="0" />
+                        <Setter Property="Margin" Value="0" />
+                        <Setter Property="Background" Value="Transparent" />
+                        <Setter Property="BorderThickness" Value="0" />
+                        <Setter Property="Focusable" Value="False" />
+                        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                    </Style>
+                </ListBox.ItemContainerStyle>
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding FormattedLine}"
+                                   Style="{StaticResource Text.MonoCaption}"
+                                   Foreground="{Binding Level, Converter={StaticResource LogLevelBrush}}"
+                                   TextWrapping="NoWrap"
+                                   Margin="0,1" />
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Grid>
+    </Border>
+</UserControl>

@@ -1,0 +1,28 @@
+<UserControl x:Class="RedStar.Controls.StatusCardControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="80" d:DesignWidth="160">
+    <Border Style="{StaticResource Panel.Card}" Padding="12,10" MinWidth="140">
+        <StackPanel>
+            <TextBlock Text="{Binding Label}" Style="{StaticResource Text.Caption}" />
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,0">
+                <TextBlock Text="{Binding Value}"
+                           FontSize="{StaticResource FontSize.Headline}"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource Brush.Text.Primary}" />
+                <TextBlock Text="{Binding Unit}"
+                           Margin="6,6,0,0"
+                           Style="{StaticResource Text.Caption}"
+                           VerticalAlignment="Bottom"
+                           Visibility="{Binding Unit, Converter={StaticResource StringNotEmpty}}" />
+            </StackPanel>
+            <TextBlock Text="{Binding Trend}"
+                       Style="{StaticResource Text.Caption}"
+                       Foreground="{StaticResource Brush.Accent.Secondary}"
+                       Margin="0,2,0,0" />
+        </StackPanel>
+    </Border>
+</UserControl>

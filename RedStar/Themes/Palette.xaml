@@ -1,0 +1,74 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Colors -->
+    <Color x:Key="Color.Background.Deep">#080A0D</Color>
+    <Color x:Key="Color.Background.Primary">#0D1014</Color>
+    <Color x:Key="Color.Background.Secondary">#12161C</Color>
+    <Color x:Key="Color.Background.Elevated">#181D25</Color>
+    <Color x:Key="Color.Background.Hover">#1F2530</Color>
+    <Color x:Key="Color.Background.Selected">#242B38</Color>
+    <Color x:Key="Color.Border.Subtle">#1E2430</Color>
+    <Color x:Key="Color.Border.Default">#2A3140</Color>
+    <Color x:Key="Color.Border.Strong">#3A4458</Color>
+    <Color x:Key="Color.Accent.Primary">#E63946</Color>
+    <Color x:Key="Color.Accent.Secondary">#00C9B7</Color>
+    <Color x:Key="Color.Accent.Muted">#8B3A42</Color>
+    <Color x:Key="Color.Text.Primary">#E8ECF2</Color>
+    <Color x:Key="Color.Text.Secondary">#9AA3B2</Color>
+    <Color x:Key="Color.Text.Muted">#5C6575</Color>
+    <Color x:Key="Color.Text.Disabled">#454D5C</Color>
+    <Color x:Key="Color.Status.Success">#3DD68C</Color>
+    <Color x:Key="Color.Status.Warning">#F0B429</Color>
+    <Color x:Key="Color.Status.Error">#FF5C6C</Color>
+    <Color x:Key="Color.Status.Info">#4DA3FF</Color>
+    <Color x:Key="Color.Status.Offline">#5C6575</Color>
+    <Color x:Key="Color.Log.Trace">#5C6575</Color>
+    <Color x:Key="Color.Log.Debug">#6B7A94</Color>
+    <Color x:Key="Color.Log.Info">#4DA3FF</Color>
+    <Color x:Key="Color.Log.Warning">#F0B429</Color>
+    <Color x:Key="Color.Log.Error">#FF5C6C</Color>
+    <Color x:Key="Color.Map.Grid">#1A2030</Color>
+    <Color x:Key="Color.Map.Crosshair">#00C9B7</Color>
+
+    <!-- Brushes -->
+    <SolidColorBrush x:Key="Brush.Background.Deep" Color="{StaticResource Color.Background.Deep}" />
+    <SolidColorBrush x:Key="Brush.Background.Primary" Color="{StaticResource Color.Background.Primary}" />
+    <SolidColorBrush x:Key="Brush.Background.Secondary" Color="{StaticResource Color.Background.Secondary}" />
+    <SolidColorBrush x:Key="Brush.Background.Elevated" Color="{StaticResource Color.Background.Elevated}" />
+    <SolidColorBrush x:Key="Brush.Background.Hover" Color="{StaticResource Color.Background.Hover}" />
+    <SolidColorBrush x:Key="Brush.Background.Selected" Color="{StaticResource Color.Background.Selected}" />
+    <SolidColorBrush x:Key="Brush.Border.Subtle" Color="{StaticResource Color.Border.Subtle}" />
+    <SolidColorBrush x:Key="Brush.Border.Default" Color="{StaticResource Color.Border.Default}" />
+    <SolidColorBrush x:Key="Brush.Border.Strong" Color="{StaticResource Color.Border.Strong}" />
+    <SolidColorBrush x:Key="Brush.Accent.Primary" Color="{StaticResource Color.Accent.Primary}" />
+    <SolidColorBrush x:Key="Brush.Accent.Secondary" Color="{StaticResource Color.Accent.Secondary}" />
+    <SolidColorBrush x:Key="Brush.Accent.Muted" Color="{StaticResource Color.Accent.Muted}" />
+    <SolidColorBrush x:Key="Brush.Text.Primary" Color="{StaticResource Color.Text.Primary}" />
+    <SolidColorBrush x:Key="Brush.Text.Secondary" Color="{StaticResource Color.Text.Secondary}" />
+    <SolidColorBrush x:Key="Brush.Text.Muted" Color="{StaticResource Color.Text.Muted}" />
+    <SolidColorBrush x:Key="Brush.Text.Disabled" Color="{StaticResource Color.Text.Disabled}" />
+    <SolidColorBrush x:Key="Brush.Status.Success" Color="{StaticResource Color.Status.Success}" />
+    <SolidColorBrush x:Key="Brush.Status.Warning" Color="{StaticResource Color.Status.Warning}" />
+    <SolidColorBrush x:Key="Brush.Status.Error" Color="{StaticResource Color.Status.Error}" />
+    <SolidColorBrush x:Key="Brush.Status.Info" Color="{StaticResource Color.Status.Info}" />
+    <SolidColorBrush x:Key="Brush.Status.Offline" Color="{StaticResource Color.Status.Offline}" />
+    <SolidColorBrush x:Key="Brush.Log.Trace" Color="{StaticResource Color.Log.Trace}" />
+    <SolidColorBrush x:Key="Brush.Log.Debug" Color="{StaticResource Color.Log.Debug}" />
+    <SolidColorBrush x:Key="Brush.Log.Info" Color="{StaticResource Color.Log.Info}" />
+    <SolidColorBrush x:Key="Brush.Log.Warning" Color="{StaticResource Color.Log.Warning}" />
+    <SolidColorBrush x:Key="Brush.Log.Error" Color="{StaticResource Color.Log.Error}" />
+    <SolidColorBrush x:Key="Brush.Map.Grid" Color="{StaticResource Color.Map.Grid}" />
+    <SolidColorBrush x:Key="Brush.Map.Crosshair" Color="{StaticResource Color.Map.Crosshair}" />
+
+    <LinearGradientBrush x:Key="Brush.Accent.Gradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#E63946" Offset="0" />
+        <GradientStop Color="#8B1E28" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="Brush.Panel.Header" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#1A1F28" Offset="0" />
+        <GradientStop Color="#12161C" Offset="1" />
+    </LinearGradientBrush>
+
+</ResourceDictionary>
